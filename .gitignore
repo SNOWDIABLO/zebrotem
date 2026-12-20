@@ -1,0 +1,4 @@
+__pycache__/
+sorties/
+*.gcode
+*.3mf
