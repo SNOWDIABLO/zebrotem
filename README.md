@@ -19,6 +19,7 @@ Deux couleurs de PLA, une seule couleur par plateau, aucun support, aucune vis, 
 
 - **La règle à imprimer sur papier** (2 pages A4, une feuille recto verso) : [regles/zebrotem_regles.pdf](regles/zebrotem_regles.pdf)
 - **La règle en vidéo** (1 min 40) : [images/zebrotem_notice.mp4](images/zebrotem_notice.mp4)
+- **Le jeu sur Printables** (téléchargement direct, commentaires) : <https://www.printables.com/model/1967195-zebrotem-totem-board-game-for-kids-jeu-de-societe>
 
 ![La règle en images](images/zebrotem_notice.png)
 
