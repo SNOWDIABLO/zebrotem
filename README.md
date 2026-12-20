@@ -6,8 +6,11 @@ Un jeu de société à imprimer en 3D, pour 2 à 4 enfants de 5 à 9 ans. Une pa
 
 Deux couleurs de PLA, une seule couleur par plateau, aucun support, aucune vis, aucun aimant.
 
-> **État : dessiné et vérifié par le calcul, pas encore imprimé par son auteur.**
-> L'emboîtement (0,35 mm de jeu entre plot et trou) reste à confirmer sur une vraie imprimante. Imprimez d'abord les blocs d'essai. Vos retours sont les bienvenus dans les « Issues ».
+> **État : premier essai imprimé le 20/12/2026** (les 3 blocs noirs, en PLA, sur une Elegoo Centauri Carbon 2) : ils s'emboîtent parfaitement. Le bloc blanc et les grands plateaux restent à imprimer. Vos retours sont les bienvenus dans les « Issues ».
+
+![Le premier essai : 3 blocs noirs empilés](images/zebrotem_essai_photo.jpg)
+
+Sur cette photo, une ligne verticale traverse les visages : c'est la couture, l'endroit où chaque couche commence. Le logiciel de découpe avait tourné les blocs d'un demi-tour en les rangeant sur le plateau, et la couture « à l'arrière » s'est retrouvée sur les visages. Pour l'éviter : **ne laissez pas le logiciel tourner les pièces**, visages vers l'avant du plateau.
 
 ## Comment on joue
 
@@ -29,7 +32,7 @@ Deux couleurs de PLA, une seule couleur par plateau, aucun support, aucune vis, 
 |---|---|---|---|
 | Bonshommes (blocs) : les 9 mélanges de trou et de plot, dans chaque couleur | 18 | 9 noirs, 9 blancs | 31 à 35 mm de large, 20 mm de haut |
 | Socle à 3 plots (rond, carré, triangle) | 1 | noir | Ø 124 × 9 mm |
-| Flocons (les points) | 13 | blancs | 37 mm, 4 mm d'épaisseur |
+| Flocons (les points) | 13 | blancs | 42 mm, 4 mm d'épaisseur |
 | Boîte ronde | 1 | blanche | Ø 128 × 66 mm |
 
 Chaque bonhomme a un trou dessous et un plot dessus. Son corps a la forme de son trou, ses yeux ont la forme de son plot : tout se voit sans retourner la pièce. Le socle sert de couvercle à la boîte, et la boîte ouverte sert de pioche.
@@ -42,7 +45,7 @@ Le noir et le blanc peuvent être remplacés par deux autres couleurs, pourvu qu
 
 ## Imprimer
 
-Réglages : buse de 0,4 mm, couches de 0,2 mm, 3 parois, remplissage 15 %, **sans supports, sans bordure**, couture à l'arrière (le visage est devant). Toutes les pièces se posent à plat, telles quelles.
+Réglages : buse de 0,4 mm, couches de 0,2 mm, 3 parois, remplissage 15 %, **sans supports, sans bordure**, couture à l'arrière (le visage est devant). Toutes les pièces se posent à plat, telles quelles, **sans les tourner** : si le logiciel range le plateau tout seul, coupez la rotation automatique.
 
 ### Plateau de 256 mm : 5 impressions
 
@@ -51,9 +54,9 @@ Réglages : buse de 0,4 mm, couches de 0,2 mm, 3 parois, remplissage 15 %, **san
 | 1 | `stl/zebrotem_essai_x3.stl` | essai : 3 vrais blocs | noir | 20 g | 49 min |
 | 2 | `stl/zebrotem_essai_blanc.stl` | essai : 1 vrai bloc | blanc | 7 g | 19 min |
 | 3 | `stl/zebrotem_plateau_noir.stl` | 6 blocs et le socle | noir | 72 g | 2 h 26 |
-| 4 | `stl/zebrotem_plateau_blanc.stl` | 8 blocs et les 13 flocons | blanc | 81 g | 3 h 24 |
+| 4 | `stl/zebrotem_plateau_blanc.stl` | 8 blocs et les 13 flocons | blanc | 88 g | 3 h 38 |
 | 5 | `stl/zebrotem_boite.stl` | la boîte | blanc | 70 g | 1 h 46 |
-| | **Total** | | noir 92 g, blanc 157 g | **250 g** | **8 h 44** |
+| | **Total** | | noir 92 g, blanc 165 g | **257 g** | **8 h 59** |
 
 Poids et durées donnés par ElegooSlicer pour une Elegoo Centauri Carbon 2, avec des vitesses douces. Ils changent selon la machine.
 
@@ -94,7 +97,7 @@ Ce que dit la simulation : 9 à 11 minutes à 2 joueurs, 10 à 13 à 3, 12 à 16
 
 ## Sécurité
 
-- À partir de 5 ans. **Pas pour un enfant qui met encore tout à la bouche.** Aucune pièce n'entre dans le gabarit « petites pièces » des normes de jouets (Ø 31,7 mm), mais c'est un objet fait maison, pas un jouet certifié.
+- À partir de 5 ans. **Pas pour un enfant qui met encore tout à la bouche.** Aucune pièce n'entre dans le gabarit « petites pièces » des normes de jouets (Ø 31,7 mm) : il faut un trou rond de 34 mm pour faire passer un bloc, et de 37 mm pour un flocon. Mais c'est un objet fait maison, pas un jouet certifié.
 - Un bloc fendu ou ébréché va à la poubelle : le PLA cassé peut couper.
 - Lavage à l'eau tiède et au savon. Pas de lave-vaisselle, pas de radiateur, pas de voiture au soleil.
 
@@ -111,4 +114,4 @@ Un jeu de SnowDiablo, dessiné avec Claude.
 
 ## In English
 
-Zébrotem is a 3D-printable board game for 2 to 4 children aged 5 to 9, with no reading needed. Each block has a hole underneath and a stud on top (circle, square or triangle). A block only fits on a stud that matches its hole, and colours must alternate floor by floor. On your turn you draw up to 3 blocks and place one; whoever places the 4th floor of a totem wins a snowflake token, and the first player with 4 tokens wins. Two PLA colours, one colour per plate, no supports. Not test-printed by the author yet: print the test blocks first. Game files are CC BY 4.0, scripts are MIT.
+Zébrotem is a 3D-printable board game for 2 to 4 children aged 5 to 9, with no reading needed. Each block has a hole underneath and a stud on top (circle, square or triangle). A block only fits on a stud that matches its hole, and colours must alternate floor by floor. On your turn you draw up to 3 blocks and place one; whoever places the 4th floor of a totem wins a snowflake token, and the first player with 4 tokens wins. Two PLA colours, one colour per plate, no supports. First test print done (3 black blocks): they stack perfectly. Keep the faces toward the front of the plate and do not let the slicer rotate the parts, or the seam lands on the faces. No piece fits the 31.7 mm small-parts gauge: a block needs a 34 mm round hole to pass, a snowflake 37 mm. Game files are CC BY 4.0, scripts are MIT.

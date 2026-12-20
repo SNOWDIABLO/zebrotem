@@ -39,9 +39,9 @@ BOUCHE_R, BOUCHE_EP, BOUCHE_Z, BOUCHE_ANGLE = 7.0, 2.0, 4.6, 40.0   # sourire : 
 SOCLE_R = 62.0      # disque Ø 124
 SOCLE_EP = 4.0
 SOCLE_PLOTS_R = 34.0   # les 3 plots sur un cercle de rayon 34 : 58,9 mm entre deux totems
-FLOCON_D = 37.0     # jeton de victoire : 33 mm au plus étroit, il n'entre pas dans le gabarit « petites pièces » (Ø 31,7)
+FLOCON_D = 42.0     # jeton de victoire : 38 mm pour passer dans un trou rond, le gabarit « petites pièces » fait Ø 31,7 (grossi le 20/12, jouet d'enfant)
 FLOCON_EP = 4.0
-FLOCON_BRAS = 8.0
+FLOCON_BRAS = 9.0   # bras plus larges = plus solides (un bras cassé ferait une petite pièce)
 NB_FLOCONS = 13     # 4 joueurs : 3 + 3 + 3 + 4
 
 # --- Boîte ronde : le socle lui sert de couvercle (posé sur un rebord, tenu par son poids) ---
